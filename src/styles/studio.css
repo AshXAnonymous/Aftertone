@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "./base.css";
+@import "./layout.css";
+@import "./pages.css";
+@import "./overlays.css";
+@import "./responsive.css";
+
+@theme {
+  --color-canvas: #111110;
+  --color-sidebar: #141413;
+  --color-panel: #191918;
+  --color-raised: #242321;
+  --color-cream: #ebdcc3;
+  --color-soft: #f7f5f0;
+  --color-secondary: #b8b1a6;
+  --color-muted: #89847c;
+  --color-line: #383530;
+  --color-line-strong: #62594d;
+  --color-candy: #d24104;
+  --color-candy-hover: #b83703;
+  --color-accent-text: #f0845a;
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+}
+
